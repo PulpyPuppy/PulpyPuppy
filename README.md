@@ -1,14 +1,10 @@
-# <p align=center>🤘 Heyo</p>
+Hi, I'm PulpyPuppy, I love airplanes
 
-<p align=center>
-  CS Student | C/C++ / Low-Level<br>
-  I do some stuff. And do some stuff no to do another stuff. Thanks.
-</p>
-
-## 🛠️ Tech Stack
+## Stack
 
 ![C++](https://img.shields.io/static/v1?label=&message=c%2B%2B&style=for-the-badge&logo=c%2B%2B&logoColor=white&color=black)
 ![C#](https://img.shields.io/static/v1?label=&message=c%23&style=for-the-badge&logo=csharp&logoColor=white&color=black)
+![Rust](https://img.shields.io/static/v1?label=&message=rust&style=for-the-badge&logo=rust&logoColor=white&color=black)
 ![Bash](https://img.shields.io/static/v1?label=&message=bash&style=for-the-badge&logo=gnu-bash&logoColor=white&color=black)
 ![Python](https://img.shields.io/static/v1?label=&message=python&style=for-the-badge&logo=python&logoColor=white&color=black)
 
@@ -20,14 +16,14 @@
 ![Git](https://img.shields.io/static/v1?label=&message=git&style=for-the-badge&logo=git&logoColor=white&color=black)
 ![Neovim](https://img.shields.io/static/v1?label=&message=neovim&style=for-the-badge&logo=neovim&logoColor=white&color=black)
 
-## 📊 GitHub Stats
+## Stats
 
 <p align="center">
   <img src="https://github-readme-stats.zohan.tech/api?username=PulpyPuppy&show_icons=true&hide_border=true&title_color=ffffff&text_color=ffffff&icon_color=ffffff&bg_color=0d1117&hide_title=true&count_private=true" alt="GitHub Stats" height="165">
   <img src="https://github-readme-stats.zohan.tech/api/top-langs/?username=PulpyPuppy&layout=compact&hide_border=true&title_color=ffffff&text_color=ffffff&icon_color=ffffff&bg_color=0d1117&hide=html,css" alt="Top Languages" height="165">
 </p>
 
-## 💟 Socials
+## Socials
 
 [![GitHub](https://img.shields.io/static/v1?label=&message=GitHub&style=flat&logo=github&logoColor=white&color=black)](https://github.com/PulpyPuppy/)
 [![Telegram](https://img.shields.io/static/v1?label=&message=Telegram&style=flat&logo=telegram&logoColor=white&color=black)](https://t.me/emilbektemir)
